@@ -7,7 +7,7 @@ COPY . .
 RUN composer dump-autoload --optimize --no-dev --no-scripts --ignore-platform-reqs
 
 # ---------- Stage 2: runtime ----------
-FROM php:8.3-cli-bookworm
+FROM php:8.4-cli-bookworm
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends libzip-dev unzip ca-certificates \
